@@ -13,6 +13,17 @@ The check packages also need the PHP extensions `dom`, `libxml`, `xmlreader` and
 
 All packages are on [Packagist](https://packagist.org/packages/qoliber/ai-readiness-audit), so no extra Composer repository or credentials are needed.
 
+Checked with Composer on a PHP 8.3 server:
+
+| Platform | Installs |
+|---|---|
+| Mage-OS 1.3, 2.3, 3.6 and 4.0 | Yes; installed and tested on Mage-OS 4.0 for every release |
+| Magento Open Source 2.4.8 | Yes |
+| Magento Open Source 2.4.7 | No: current Composer blocks the `league/flysystem` 2.x that Magento 2.4.7 itself requires, over a security advisory, which stops any `composer require` there |
+| Magento Open Source 2.4.6 and older | No: they run PHP 8.2 at most |
+
+If Composer refuses, see [Composer cannot install the packages](troubleshooting.md#composer-cannot-install-the-packages).
+
 ## Install everything
 
 `qoliber/ai-readiness-audit` installs the audit and all five check packages, for the full 24-check audit:

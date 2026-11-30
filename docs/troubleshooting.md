@@ -1,5 +1,14 @@
 # Troubleshooting
 
+## Composer cannot install the packages
+
+**Cause:** Composer stops with `Your requirements could not be resolved to an installable set of packages.` and lists the requirements that clash. It changes nothing in your project.
+
+- `qoliber/agent-readiness-audit 1.0.0 requires php ~8.3.0 || ~8.4.0 || ~8.5.0 -> your php version (8.2.x) does not satisfy that requirement`: the store runs PHP 8.2 or older.
+- `magento/product-community-edition 2.4.7-pN requires league/flysystem ^2.4 -> ... not loaded, because they are affected by security advisories`: Magento 2.4.7 itself requires a `league/flysystem` version that current Composer blocks. It stops any `composer require` on 2.4.7, not only this one.
+
+**Fix:** run the store on PHP 8.3 or later, which on Magento Open Source means 2.4.8 (or 2.4.7 once its advisory is resolved for your project). Mage-OS 1.3 and later are fine on PHP 8.3. The audit packages do not use the MCP SDK, so the Bricklayer conflict of the full [AI Readiness Suite](https://github.com/qoliber/ai-readiness-suite#installation-problems) does not affect them.
+
 ## AI Readiness is missing from System → Tools
 
 **Cause:** your admin role does not include the **AI Readiness Audit** permission, or the module was enabled without clearing the cache.

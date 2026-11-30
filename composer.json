@@ -1,0 +1,49 @@
+{
+    "name": "qoliber/ai-readiness-audit",
+    "description": "AI Readiness Audit for Magento 2 and Mage-OS: audit what AI agents find on a store view, from robots.txt to agentic commerce, with a readiness score, a level and a next step for every finding.",
+    "type": "metapackage",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "qoliber",
+            "email": "extensions@qoliber.com",
+            "homepage": "https://qoliber.com"
+        }
+    ],
+    "homepage": "https://github.com/qoliber/ai-readiness-audit",
+    "support": {
+        "email": "extensions@qoliber.com",
+        "issues": "https://github.com/qoliber/ai-readiness-audit/issues",
+        "source": "https://github.com/qoliber/ai-readiness-audit",
+        "docs": "https://github.com/qoliber/ai-readiness-audit/tree/main/docs",
+        "security": "https://security.qoliber.com"
+    },
+    "keywords": [
+        "magento",
+        "magento2",
+        "mage-os",
+        "ai",
+        "ai-agents",
+        "agent-readiness",
+        "audit",
+        "llm",
+        "mcp",
+        "agentic-commerce",
+        "robots-txt"
+    ],
+    "require": {
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+        "qoliber/agent-readiness-audit": "^1.1",
+        "qoliber/agent-readiness-bot-access": "^1.1",
+        "qoliber/agent-readiness-capabilities": "^1.1",
+        "qoliber/agent-readiness-commerce": "^1.1",
+        "qoliber/agent-readiness-content": "^1.1",
+        "qoliber/agent-readiness-discoverability": "^1.1"
+    },
+    "suggest": {
+        "qoliber/ai-readiness-suite": "Everything in this audit plus the storefront modules that make its checks pass: Markdown Content, Search for Agents and the UCP catalog over REST and MCP",
+        "qoliber/markdown-content": "Answers agents with a Markdown version of each storefront page, which the Markdown negotiation check looks for"
+    },
+    "minimum-stability": "stable"
+}

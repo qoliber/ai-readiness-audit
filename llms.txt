@@ -1,0 +1,35 @@
+# AI Readiness Audit for Magento 2 and Mage-OS
+
+> Open-source (MIT) Magento 2 and Mage-OS extension by Qoliber. It adds System → Tools → AI Readiness to Magento Admin, where an administrator audits what AI agents can find on a store view's public storefront: 24 checks in five groups (discoverability, content accessibility, bot access control, API/authentication/agent discovery, agentic commerce), a readiness score, a readiness level from 0 (Not Ready) to 5 (Agent-Native), and a recommendation for every finding. Install with `composer require qoliber/ai-readiness-audit`. Requires PHP 8.3 to 8.5 and Magento Open Source 2.4.7+ or Mage-OS.
+
+Key facts:
+
+- Results: Pass needs positive evidence; Needs attention (fail) needs a conclusive negative answer such as a 404; a timeout, a blocked or rate-limited request (401, 403, 429), a server error or incomplete discovery is Unverified and never lowers the score.
+- The audit only sends read requests from the Magento server to the store view's public origin, refuses private and loopback addresses, and stops after 30 seconds.
+- Six Composer packages: qoliber/agent-readiness-audit (admin screen, scanner, transport) and five check groups (qoliber/agent-readiness-discoverability, -content, -bot-access, -capabilities, -commerce). qoliber/ai-readiness-audit installs all six.
+- Checks are added by implementing Qoliber\AgentReadinessAudit\Api\CheckGroupInterface and registering it with the Scanner in di.xml.
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/README.md): what the extension does, install, packages
+- [Installation](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/installation.md): Composer install, enabling, verifying, upgrading and removing
+- [Configuration](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/configuration.md): the AI Readiness Audit ACL permission and which store views can be audited
+- [Usage](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/usage.md): running an audit, Customize checks, the score, the readiness levels, result statuses, Audit details and report links
+- [Troubleshooting](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/troubleshooting.md): every message the audit shows, its cause and fix
+- [Developer guide](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/developer.md): architecture, admin routes, ACL, request policy, the verdict rule, writing checks, tests
+
+## Check reference
+
+- [Modules](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/modules/README.md): the six packages
+- [Discoverability checks](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/modules/agent-readiness-discoverability.md): robots.txt, Sitemap, Link headers, DNS for AI Discovery
+- [Content accessibility checks](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/modules/agent-readiness-content.md): Markdown negotiation, Search for Agents
+- [Bot access control checks](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/modules/agent-readiness-bot-access.md): AI bot rules, Content Signals, Web Bot Auth
+- [API, authentication and agent discovery checks](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/modules/agent-readiness-capabilities.md): API Catalog, OAuth, Auth.md, MCP Server Card, A2A Agent Card, Agent Skills, WebMCP, ARD, Poppy
+- [Agentic commerce checks](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/modules/agent-readiness-commerce.md): x402, MPP, UCP, ACP, AP2
+- [AI Readiness Audit module](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/docs/modules/agent-readiness-audit.md): the admin screen, scanner and report storage
+
+## Optional
+
+- [Changelog](https://raw.githubusercontent.com/qoliber/ai-readiness-audit/main/CHANGELOG.md)
+- [AI Readiness Suite](https://raw.githubusercontent.com/qoliber/ai-readiness-suite/main/README.md): this audit plus the open-source storefront modules that make its checks pass
+- [Markdown Content](https://raw.githubusercontent.com/qoliber/markdown-content/main/README.md): Markdown versions of storefront pages for agents

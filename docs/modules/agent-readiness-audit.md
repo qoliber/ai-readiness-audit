@@ -4,7 +4,7 @@ Adds the AI Readiness screen to Magento Admin and runs the checks that the check
 
 ## Package
 
-`qoliber/agent-readiness-audit`, version 1.1.0. Install it with `composer require qoliber/agent-readiness-audit` ([Installation](../installation.md)).
+`qoliber/agent-readiness-audit`, version 1.0.0. Install it with `composer require qoliber/agent-readiness-audit` ([Installation](../installation.md)).
 
 Requires: `magento/framework`, `magento/module-backend`, `magento/module-store`.
 

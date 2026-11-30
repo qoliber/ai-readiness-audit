@@ -4,7 +4,7 @@ Adds the **API, authentication and agent discovery** group to the audit: the doc
 
 ## Package
 
-`qoliber/agent-readiness-capabilities`, version 1.1.0. Install it with `composer require qoliber/agent-readiness-capabilities` ([Installation](../installation.md)).
+`qoliber/agent-readiness-capabilities`, version 1.0.0. Install it with `composer require qoliber/agent-readiness-capabilities` ([Installation](../installation.md)).
 
 Requires: `qoliber/agent-readiness-audit`.
 

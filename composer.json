@@ -34,12 +34,12 @@
     ],
     "require": {
         "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
-        "qoliber/agent-readiness-audit": "^1.1",
-        "qoliber/agent-readiness-bot-access": "^1.1",
-        "qoliber/agent-readiness-capabilities": "^1.1",
-        "qoliber/agent-readiness-commerce": "^1.1",
-        "qoliber/agent-readiness-content": "^1.1",
-        "qoliber/agent-readiness-discoverability": "^1.1"
+        "qoliber/agent-readiness-audit": "^1.0",
+        "qoliber/agent-readiness-bot-access": "^1.0",
+        "qoliber/agent-readiness-capabilities": "^1.0",
+        "qoliber/agent-readiness-commerce": "^1.0",
+        "qoliber/agent-readiness-content": "^1.0",
+        "qoliber/agent-readiness-discoverability": "^1.0"
     },
     "suggest": {
         "qoliber/ai-readiness-suite": "Everything in this audit plus the storefront modules that make its checks pass: Markdown Content, Search for Agents and the UCP catalog over REST and MCP",

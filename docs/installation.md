@@ -72,7 +72,7 @@ bin/magento setup:di:compile
 bin/magento cache:flush
 ```
 
-Read the [changelog](../CHANGELOG.md) first. Version 1.1 changes the check provider API; providers written for 1.0 keep working (see [Developer guide](developer.md#add-your-own-checks)).
+Read the [changelog](../CHANGELOG.md) first.
 
 ## Uninstall
 

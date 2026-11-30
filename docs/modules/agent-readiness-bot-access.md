@@ -4,7 +4,7 @@ Adds the **Bot access control** group to the audit: whether robots.txt addresses
 
 ## Package
 
-`qoliber/agent-readiness-bot-access`, version 1.1.0. Install it with `composer require qoliber/agent-readiness-bot-access` ([Installation](../installation.md)).
+`qoliber/agent-readiness-bot-access`, version 1.0.0. Install it with `composer require qoliber/agent-readiness-bot-access` ([Installation](../installation.md)).
 
 Requires: `qoliber/agent-readiness-audit`.
 

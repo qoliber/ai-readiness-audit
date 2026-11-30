@@ -4,7 +4,7 @@ Adds the **Discoverability** group to the audit: whether agents can find your pa
 
 ## Package
 
-`qoliber/agent-readiness-discoverability`, version 1.1.0. Install it with `composer require qoliber/agent-readiness-discoverability` ([Installation](../installation.md)).
+`qoliber/agent-readiness-discoverability`, version 1.0.0. Install it with `composer require qoliber/agent-readiness-discoverability` ([Installation](../installation.md)).
 
 Requires: `qoliber/agent-readiness-audit`.
 

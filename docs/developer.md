@@ -115,7 +115,7 @@ Register the group under its ID in your module's `etc/di.xml`, and add `Qoliber_
 - The `CheckResult` arguments are the label, the status, the summary, whether the check is optional, evidence lines and a recommendation. A check that fails or warns should always give a recommendation.
 - An exception in a check, or a result with an unknown status, is caught and logged as "AI readiness check failed to execute."; the report shows that check as Unverified.
 - The five built-in groups are `discoverability`, `content`, `bot_access`, `capabilities` and `commerce`. Other groups are shown after them, under the heading `getLabel()` returns.
-- Providers written for 1.0 against the deprecated `CheckProviderInterface` (IDs mapped to callables) still run, labelled from their IDs and counted as core checks.
+- Providers written against the deprecated `CheckProviderInterface` (IDs mapped to callables) still run, labelled from their IDs and counted as core checks.
 
 ### ProbeInterface
 

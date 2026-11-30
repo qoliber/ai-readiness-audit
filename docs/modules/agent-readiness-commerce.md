@@ -4,7 +4,7 @@ Adds the **Agentic commerce** group to the audit: whether an agent can find out 
 
 ## Package
 
-`qoliber/agent-readiness-commerce`, version 1.1.0. Install it with `composer require qoliber/agent-readiness-commerce` ([Installation](../installation.md)).
+`qoliber/agent-readiness-commerce`, version 1.0.0. Install it with `composer require qoliber/agent-readiness-commerce` ([Installation](../installation.md)).
 
 Requires: `qoliber/agent-readiness-audit`.
 

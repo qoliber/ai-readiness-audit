@@ -30,7 +30,7 @@ Guidance for AI coding agents and assistants working on this repository.
 - Relative links only between pages in `docs/`; images as `images/<name>.png`. Absolute links for other repositories.
 - A change to behaviour needs an entry in the affected package's `CHANGELOG.md` and here, in [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format.
 - The verdict rule is the product's core promise and every check follows it: Pass needs positive evidence; Needs attention (`fail`) needs a conclusive negative answer; a timeout, a blocked or rate-limited request (401, 403, 407, 408, 425, 429, 451), a 5xx or discovery that could not be completed is Unverified. Do not document or implement exceptions to it.
-- The six packages are versioned together; the metapackage requires them with `^1.1`.
+- The six packages are versioned together; the metapackage requires them with `^1.0`.
 
 ## Testing a change
 

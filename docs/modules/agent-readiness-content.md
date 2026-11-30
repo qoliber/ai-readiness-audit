@@ -4,7 +4,7 @@ Adds the **Content accessibility** group to the audit: whether an agent can ask 
 
 ## Package
 
-`qoliber/agent-readiness-content`, version 1.1.0. Install it with `composer require qoliber/agent-readiness-content` ([Installation](../installation.md)).
+`qoliber/agent-readiness-content`, version 1.0.0. Install it with `composer require qoliber/agent-readiness-content` ([Installation](../installation.md)).
 
 Requires: `qoliber/agent-readiness-audit`, `symfony/yaml`.
 

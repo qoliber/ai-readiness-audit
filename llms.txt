@@ -1,6 +1,6 @@
 # AI Readiness Audit for Magento 2 and Mage-OS
 
-> Open-source (MIT) Magento 2 and Mage-OS extension by Qoliber. It adds System → Tools → AI Readiness to Magento Admin, where an administrator audits what AI agents can find on a store view's public storefront: 24 checks in five groups (discoverability, content accessibility, bot access control, API/authentication/agent discovery, agentic commerce), a readiness score, a readiness level from 0 (Not Ready) to 5 (Agent-Native), and a recommendation for every finding. Install with `composer require qoliber/ai-readiness-audit`. Requires PHP 8.3 to 8.5 and Magento Open Source 2.4.7+ or Mage-OS.
+> Open-source (MIT) Magento 2 and Mage-OS extension by Qoliber. It adds System → Tools → AI Readiness to Magento Admin, where an administrator audits what AI agents can find on a store view's public storefront: 24 checks in five groups (discoverability, content accessibility, bot access control, API/authentication/agent discovery, agentic commerce), a readiness score, a readiness level from 0 (Not Ready) to 5 (Agent-Native), and a recommendation for every finding. Install with `composer require qoliber/ai-readiness-audit`. Requires PHP 8.3 to 8.5 and magento/framework ^103.0. See Installation for the verified Mage-OS configurations and Magento Open Source test status.
 
 Key facts:
 

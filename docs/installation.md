@@ -5,7 +5,7 @@
 | Requirement | Version |
 |---|---|
 | PHP | 8.3, 8.4 or 8.5, with the `curl` extension |
-| Magento | Magento Open Source 2.4.7 or later, or Mage-OS (`magento/framework` ^103.0) |
+| Platform dependency | `magento/framework` ^103.0. See the [compatibility table](#compatibility) for verified platforms. |
 | Magento modules | `Magento_Backend`, `Magento_Store` |
 | Outbound connections | Your server must reach the store's public storefront over HTTPS. The audit connects directly and does not use a proxy. |
 
@@ -13,14 +13,18 @@ The check packages also need the PHP extensions `dom`, `libxml`, `xmlreader` and
 
 All packages are on [Packagist](https://packagist.org/packages/qoliber/ai-readiness-audit), so no extra Composer repository or credentials are needed.
 
-Checked with Composer on a PHP 8.3 server:
+## Compatibility
 
-| Platform | Installs |
-|---|---|
-| Mage-OS 1.3, 2.3, 3.6 and 4.0 | Yes; installed and tested on Mage-OS 4.0 for every release |
-| Magento Open Source 2.4.8 | Yes |
-| Magento Open Source 2.4.7 | No: current Composer blocks the `league/flysystem` 2.x that Magento 2.4.7 itself requires, over a security advisory, which stops any `composer require` there |
-| Magento Open Source 2.4.6 and older | No: they run PHP 8.2 at most |
+| Platform | Composer installation | Audit runtime |
+|---|---|---|
+| Mage-OS 4.0.0 | Verified | PHP 8.4 in developer and production modes. PHP 8.5 in developer mode. |
+| Mage-OS 3.6.0 | Verified | PHP 8.4 in developer mode. |
+| Mage-OS 2.3.0 and 1.3.1 | Verified | PHP 8.3 in developer mode. |
+| Magento Open Source 2.4.8 | Resolves | Pending. The 2.4.8-p4 CI jobs require Magento repository credentials. |
+| Magento Open Source 2.4.7 | Blocked by Composer's security advisory on Magento's required `league/flysystem` 2.x. | — |
+| Magento Open Source 2.4.6 and older | Blocked by the packages' PHP 8.3 minimum. | — |
+
+The Mage-OS rows report fresh installation, unit test and Playwright results. [Audit release gate](https://github.com/qoliber/ai-readiness-audit/actions/runs/46634307282)
 
 If Composer refuses, see [Composer cannot install the packages](troubleshooting.md#composer-cannot-install-the-packages).
 

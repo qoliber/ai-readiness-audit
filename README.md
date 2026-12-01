@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.md)
 [![Packagist](https://img.shields.io/packagist/v/qoliber/ai-readiness-audit.svg)](https://packagist.org/packages/qoliber/ai-readiness-audit)
 ![PHP 8.3 to 8.5](https://img.shields.io/badge/PHP-8.3%20to%208.5-777bb4.svg)
-![Magento 2.4.7+ and Mage-OS](https://img.shields.io/badge/Magento-2.4.7%2B%20%7C%20Mage--OS-f26322.svg)
+[![Mage-OS runtime verified](https://img.shields.io/badge/Mage--OS-runtime%20verified-f26322.svg)](docs/installation.md#compatibility)
 
 AI assistants, shopping agents and answer engines now visit your store alongside browsers and search crawlers. **AI Readiness Audit** shows you, from your Magento admin, what those agents can find on a store view today, scores it, and tells you what to publish next.
 
@@ -87,11 +87,11 @@ The same pages are published as the [project wiki](https://github.com/qoliber/ai
 
 ## Requirements
 
-PHP 8.3, 8.4 or 8.5 with `curl`. Magento Open Source 2.4.7 or later, or Mage-OS, on `magento/framework` ^103.0. Outbound HTTPS from the Magento server to the storefront.
+PHP 8.3, 8.4 or 8.5 with `curl`, `magento/framework` ^103.0, and outbound HTTPS from the server to the storefront. See [Compatibility](docs/installation.md#compatibility) for the tested platform and PHP combinations.
 
 ## Tested
 
-Each package proves every one of its checks three ways in unit tests: a pass on a storefront that publishes what it looks for, a conclusive failure on one that does not, and an unverified result when the storefront answers 503, 429 or 403 or times out. 308 unit tests in all. The audit package ships its own Playwright suite (32 tests): admin flows, access control, report links, and the scanner against six test storefronts, including one that turns the audit away and one slower than the audit allows, in developer and production mode. A release-gate workflow installs the packaged releases into fresh Magento and Mage-OS projects and runs these suites there.
+Each package proves every one of its checks three ways in unit tests: a pass on a storefront that publishes what it looks for, a conclusive failure on one that does not, and an unverified result when the storefront answers 503, 429 or 403 or times out. 308 unit tests in all. The audit package ships its own Playwright suite (32 tests): admin flows, access control, report links, and the scanner against six test storefronts, including one that turns the audit away and one slower than the audit allows, in developer and production mode. The release gate installs the packaged releases into fresh projects and runs these suites. The work on Mage-OS and Magento Open Source is tracked in the [compatibility table](docs/installation.md#compatibility).
 
 ## Contributing and support
 
